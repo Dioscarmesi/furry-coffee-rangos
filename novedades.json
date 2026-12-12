@@ -1,0 +1,20 @@
+{
+  "version": "V1",
+  "actualizado": "2026-12-12",
+  "titulo": "Novedades de Furry Coffee",
+  "zonaHoraria": -6,
+  "categorias": [
+    { "nombre": "Cafetería", "color": "#D19F6A", "entradas": [
+      { "fecha": "2026-12-12", "texto": "La carta de las mesas usa los mismos nombres que la tablet de la barra." },
+      { "fecha": "2026-12-12", "texto": "Nuevo servicio en Cariñitos: Compañía (15 min)." },
+      { "fecha": "2026-12-12", "texto": "Arreglado: tazas que desaparecían al dejarlas en la mesa." }
+    ] },
+    { "nombre": "Juegos", "color": "#8FE39A", "entradas": [
+      { "fecha": "2026-12-12", "texto": "Ajedrez en las mesas: pulsa JUEGOS en la esquina de tu mesa (hay 3 tableros)." }
+    ] },
+    { "nombre": "Eventos", "color": "#E05A6A", "entradas": [
+      { "fecha": "2026-12-12", "texto": "Nuevo calendario en la recepción con los próximos eventos." }
+    ] }
+  ],
+  "eventos": []
+}
